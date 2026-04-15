@@ -1,0 +1,27 @@
+
+l
+java:S1192B"ODefine a constant instead of duplicating this literal "Enter Filename" 3 times.(ÜŞÌ¯8ˆıËÃ1
+L
+java:S1121".Extract the assignment out of this expression.(¢È’±8ˆıËÃ1
+J
+java:S1604>"(Make this anonymous inner class a lambda(ãöÀ—ÿÿÿÿÿ8ˆıËÃ1
+J
+java:S1604Y"(Make this anonymous inner class a lambda(‚…ßÆşÿÿÿÿ8ˆıËÃ1
+D
+java:S1604k"(Make this anonymous inner class a lambda(¦û½*8ˆıËÃ1
+J
+java:S1604}"(Make this anonymous inner class a lambda(à¹ı‡şÿÿÿÿ8ˆıËÃ1
+n
+java:S3776&"RRefactor this method to reduce its Cognitive Complexity from 18 to the 15 allowed.(©ÒíQ8ŠŠıËÃ1
+E
+java:S14812"(Remove this unused "rnd" local variable.(–áÍÈ8ä°“ÓÃ1
+<
+java:S2119‘"Save and re-use this "Random".(–áÍÈ8ŠıËÃ1
+p
+java:S3776€"RRefactor this method to reduce its Cognitive Complexity from 39 to the 15 allowed.(óıçó8«Œ³ÓÃ1
+p
+java:S3776¿"RRefactor this method to reduce its Cognitive Complexity from 38 to the 15 allowed.(ôç–Ÿ8²Œ³ÓÃ1
+]
+java:S1128";Remove this unused import 'javax.swing.event.MenuKeyEvent'.(ĞÁüÿÿÿÿÿ8è–”ÓÃ1
+[
+java:S1128">Remove this unused import 'javax.swing.event.MenuKeyListener'.(ÑÎ«µ8è–”ÓÃ1

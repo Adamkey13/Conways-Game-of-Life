@@ -1,0 +1,21 @@
+
+b
+java:S11922"GDefine a constant instead of duplicating this literal "matrix" 4 times.(§ñ¯ıÿÿÿÿ
+
+java:S1319˜"sThe return type of this method should be an interface such as "Map" rather than the implementation "LinkedHashMap".(´½ñÉşÿÿÿÿ
+Q
+java:S2755š"3Disable access to external entities in XML parsing.(ğ¨ºî8Â¡şÑÃ1
+P
+java:S2755!"3Disable access to external entities in XML parsing.(ğ¨ºî8ÅôÒÃ1
+P
+java:S2755Z"3Disable access to external entities in XML parsing.(ğ¨ºî8÷¨öÑÃ1
+P
+java:S2755H"3Disable access to external entities in XML parsing.(İ‰Ë–8“ÁˆÒÃ1
+Q
+java:S2755Ê"3Disable access to external entities in XML parsing.(ğ¨ºî8éÙÒÃ1
+U
+java:S1118":Add a private constructor to hide the implicit public one.(‰Ü„ùÿÿÿÿ
+@	java:S106a"+Replace this use of System.out by a logger.(¥Á³õ
+;
+java:S1168¾"$Return an empty map instead of null.(¥¹ï
+H	java:S106í"+Replace this use of System.out by a logger.(äƒÙİ8ùÙÒÃ1

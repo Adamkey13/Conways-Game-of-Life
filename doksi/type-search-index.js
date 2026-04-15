@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes","url":"allclasses-index.html"},{"p":"gol","l":"CellButton"},{"p":"gol","l":"GameBoard"},{"p":"gol","l":"GameOfLife"},{"p":"gol","l":"MatrixConfiguration"},{"p":"gol","l":"MatrixXmlManager"}]
